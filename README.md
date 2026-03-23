@@ -3,7 +3,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=rene-f&label=Profile%20views&color=0e75b6&style=flat" alt="rene-f" /> </p>
 
-- 🔭 I’m currently working on **[xRSPS]([https://github.com/Rene-F/billy-couragecrusade-website](https://github.com/xrsps/xrsps-typescript))**
+- 🔭 I’m currently working on **[xRSPS](https://github.com/xrsps/xrsps-typescript)**
 
 - 🌱 Learning **JavaScript Algorithms and Data Structures** at: [freecodecamp.org](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/)
 
