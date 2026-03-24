@@ -12,9 +12,6 @@
 - 📑 My certifications are over at **LinkedIn**
 
 - 📫 How to reach me:
-  - LinkedIn: https://www.linkedin.com/in/reneffreelancer/
-  - UpWork: https://www.upwork.com/freelancers/~01453ce4357869d435
-  - Email: **reneffreelancer@gmail.com**
   - My Website: Under construction 👨‍💻.
 - 🤹‍♂️ **Skills:** UX/UI Design, HTML, CSS, JS, Web Development and Responsive Design, Game Development and Design.
 
