@@ -1,21 +1,81 @@
-<h1 align="center">Hi 👋, I'm Rene</h1>
-<h3 align="center">A developer from Estonia 🇪🇪</h3>
+<h1 align="center">Hi there, I'm RoskoFig 👋</h1>
+<h3 align="center">Web development, Minecraft modding &amp; technical support from Estonia.</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=rene-f&label=Profile%20views&color=0e75b6&style=flat" alt="rene-f" /> </p>
+<p align="center">
+  <a href="https://github.com/RoskoFig">
+    <img src="https://komarev.com/ghpvc/?username=roskofig&amp;label=Profile%20views&amp;color=64748b&amp;style=flat" alt="Profile views" />
+  </a>
+</p>
 
-- 🔭 I’m currently working on **[xRSPS](https://github.com/xrsps/xrsps-typescript)**
+### About me
 
-- 🌱 Learning **JavaScript Algorithms and Data Structures** at: [freecodecamp.org](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/)
+- 💻 Web development & Minecraft modding
+- 🔭 Currently working on **Serverplayer**
+- 🌱 Exploring Java & AI-assisted development
+- 💼 Technical Support at [WiseHosting](https://wisehosting.com/)
+- ✍️ Writing technical articles & guides
+- 💬 Ask me about Minecraft servers & frontend development
+- ⚡ Passionate about technology, design & user experience
 
-- 💬 Ask me about **HTML, CSS, JS, Wordpress, Design**
+### Connect with me
 
-- 📑 My certifications are over at **LinkedIn**
+<p align="left">
+  <a href="https://github.com/RoskoFig" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/GitHub-RoskoFig-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="RoskoFig on GitHub" />
+  </a>
+</p>
 
-- 📫 How to reach me:
-  - My Website: Under construction 👨‍💻.
-- 🤹‍♂️ **Skills:** UX/UI Design, HTML, CSS, JS, Web Development and Responsive Design, Game Development and Design.
+### Languages and tools
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://www.framer.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/framer/framer-icon.svg" alt="framer" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://mariadb.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg" alt="mariadb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> <a href="https://unrealengine.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/kenangundogan/fontisto/036b7eca71aab1bef8e6a0518f7329f13ed62f6b/icons/svg/brand/unreal-engine.svg" alt="unreal" width="40" height="40"/> </a> </p>
+### Languages and tools
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api?username=rene-f&theme=midnight-purple&show_icons=true&locale=en" alt="rene-f" />&nbsp;<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rene-f&theme=midnight-purple&show_icons=true&locale=en&layout=donut" alt="rene-f" /></p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=androidstudio" alt="Android Studio" width="40" height="40" />
+  <img src="https://skillicons.dev/icons?i=aws" alt="AWS" width="40" height="40" />
+  <img src="https://skillicons.dev/icons?i=azure" alt="Azure" width="40" height="40" />
+  <img src="https://skillicons.dev/icons?i=blender" alt="Blender" width="40" height="40" />
+  <img src="https://skillicons.dev/icons?i=bootstrap" alt="Bootstrap" width="40" height="40" />
+  <img src="https://skillicons.dev/icons?i=cpp" alt="C++" width="40" height="40" />
+  <img src="https://skillicons.dev/icons?i=css" alt="CSS3" width="40" height="40" />
+  <img src="https://skillicons.dev/icons?i=docker" alt="Docker" width="40" height="40" />
+  <img src="https://skillicons.dev/icons?i=figma" alt="Figma" width="40" height="40" />
+  <img src="https://skillicons.dev/icons?i=firebase" alt="Firebase" width="40" height="40" />
+  <img src="https://skillicons.dev/icons?i=flutter" alt="Flutter" width="40" height="40" />
+  <img src="https://cdn.simpleicons.org/framer" alt="Framer" width="40" height="40" />
+  <img src="https://skillicons.dev/icons?i=git" alt="Git" width="40" height="40" />
+  <img src="https://skillicons.dev/icons?i=grafana" alt="Grafana" width="40" height="40" />
+  <img src="https://skillicons.dev/icons?i=html" alt="HTML5" width="40" height="40" />
+  <img src="https://cdn.simpleicons.org/huggingface" alt="Hugging Face" width="40" height="40" />
+  <img src="https://skillicons.dev/icons?i=illustrator" alt="Illustrator" width="40" height="40" />
+  <img src="https://skillicons.dev/icons?i=java" alt="Java" width="40" height="40" />
+  <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" width="40" height="40" />
+  <img src="https://skillicons.dev/icons?i=kotlin" alt="Kotlin" width="40" height="40" />
+  <img src="https://skillicons.dev/icons?i=linux" alt="Linux" width="40" height="40" />
+  <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" width="40" height="40" />
+  <img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" width="40" height="40" />
+  <img src="https://cdn.simpleicons.org/ollama" alt="Ollama" width="40" height="40" />
+  <img src="https://skillicons.dev/icons?i=photoshop" alt="Photoshop" width="40" height="40" />
+  <img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" width="40" height="40" />
+  <img src="https://skillicons.dev/icons?i=py" alt="Python" width="40" height="40" />
+  <img src="https://skillicons.dev/icons?i=react" alt="React" width="40" height="40" />
+  <img src="https://skillicons.dev/icons?i=sass" alt="Sass / SCSS" width="40" height="40" />
+  <img src="https://skillicons.dev/icons?i=sqlite" alt="SQLite" width="40" height="40" />
+  <img src="https://skillicons.dev/icons?i=tailwind" alt="Tailwind CSS" width="40" height="40" />
+  <img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" width="40" height="40" />
+  <img src="https://skillicons.dev/icons?i=unity" alt="Unity" width="40" height="40" />
+  <img src="https://skillicons.dev/icons?i=unreal" alt="Unreal Engine" width="40" height="40" />
+  <img src="https://skillicons.dev/icons?i=vue" alt="Vue.js" width="40" height="40" />
+</p>
+
+### Selected projects
+
+| Project | Description |
+| --- | --- |
+| **No name yet** | A Minecraft mod focused on backpacks. Currently in development. |
+| **Serverplayer** | Minecraft server world to singleplayer converter, browser-based. Currently in development. |
+
+### GitHub stats
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=roskofig&amp;theme=github-dark-blue&amp;hide_border=true" alt="RoskoFig's GitHub contribution streak" />
+</p>
